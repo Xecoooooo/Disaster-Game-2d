@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://k7mrosopu01t"]
+
+[ext_resource type="Texture2D" uid="uid://m4v7w86q8pnk" path="res://Assets/Items/l0_sprite_02.png" id="1_5tw1m"]
+[ext_resource type="Script" uid="uid://11v85pg4dd55" path="res://Scripts/bag.gd" id="1_yeinl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yeinl"]
+size = Vector2(16.5, 17)
+
+[node name="item_name" type="Area2D" unique_id=317159566]
+position = Vector2(5, 3)
+collision_layer = 16
+script = ExtResource("1_yeinl")
+item_name = "Bag"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2091236213]
+position = Vector2(-7.5, -8.5)
+scale = Vector2(0.53125, 0.46875)
+texture = ExtResource("1_5tw1m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2065161620]
+position = Vector2(-8, -10)
+shape = SubResource("RectangleShape2D_yeinl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

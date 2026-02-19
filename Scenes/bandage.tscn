@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://befvbu2v2p37s"]
+
+[ext_resource type="Texture2D" uid="uid://c7e0vqq7wlduv" path="res://Assets/Items/l0_sprite_06.png" id="1_2juse"]
+[ext_resource type="Script" uid="uid://cuf1j36y426a7" path="res://Scripts/bandage.gd" id="1_tgi7l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgi7l"]
+size = Vector2(11, 12)
+
+[node name="item_name" type="Area2D" unique_id=523761161]
+collision_layer = 16
+script = ExtResource("1_tgi7l")
+item_name = "Bandage"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=151272803]
+position = Vector2(-18.5, -2.7499993)
+scale = Vector2(0.28125, 0.26562506)
+texture = ExtResource("1_2juse")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=82037213]
+position = Vector2(-19, -3)
+shape = SubResource("RectangleShape2D_tgi7l")

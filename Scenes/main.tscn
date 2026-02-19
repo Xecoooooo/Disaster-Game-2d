@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ckucojhedbgm6"]
+
+[ext_resource type="PackedScene" uid="uid://d2mosh6tescs2" path="res://Scenes/player.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://cytrhrarive2a" path="res://Scenes/world.tscn" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://d11aa8ddc7iu8" path="res://Scenes/Transition.tscn" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://k5isgfojl6au" path="res://Scenes/water_bottle.tscn" id="4_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://k7mrosopu01t" path="res://Scenes/bag.tscn" id="5_344ge"]
+[ext_resource type="PackedScene" uid="uid://cal762lpw57fu" path="res://Scenes/flashlight.tscn" id="6_ynf5e"]
+[ext_resource type="PackedScene" uid="uid://d0sohlb3gvckm" path="res://Scenes/medicine.tscn" id="7_hptm8"]
+[ext_resource type="PackedScene" uid="uid://dyuu6e6lk56sd" path="res://Scenes/quest_ui.tscn" id="8_d1ilt"]
+
+[node name="Main" type="Node2D" unique_id=871042145]
+position = Vector2(839, 432)
+
+[node name="world" parent="." unique_id=1363349656 instance=ExtResource("2_bo1nx")]
+position = Vector2(-34, 6)
+
+[node name="Player" parent="." unique_id=878116715 instance=ExtResource("1_jjgbg")]
+position = Vector2(-144, -17)
+
+[node name="transition" parent="." unique_id=847481506 instance=ExtResource("3_8gbba")]
+position = Vector2(-26, -37)
+
+[node name="WaterBottle" parent="." unique_id=1926384676 instance=ExtResource("4_jjvhh")]
+position = Vector2(-58, 88)
+
+[node name="bag" parent="." unique_id=317159566 instance=ExtResource("5_344ge")]
+position = Vector2(-177, 27)
+
+[node name="flashlight" parent="." unique_id=1414902989 instance=ExtResource("6_ynf5e")]
+position = Vector2(-141, 25)
+
+[node name="medicine" parent="." unique_id=1750933917 instance=ExtResource("7_hptm8")]
+position = Vector2(-62, -22)
+
+[node name="QuestUI" parent="." unique_id=600604910 instance=ExtResource("8_d1ilt")]

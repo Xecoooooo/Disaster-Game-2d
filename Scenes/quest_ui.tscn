@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dyuu6e6lk56sd"]
+
+[ext_resource type="Script" uid="uid://0otal7dwd67n" path="res://Scripts/quest_ui.gd" id="1_vg0qh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vg0qh"]
+bg_color = Color(0.93333334, 0.8509804, 0.7176471, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.54509807, 0.43529412, 0.2784314, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="SystemFont" id="SystemFont_mv1j6"]
+subpixel_positioning = 0
+
+[node name="QuestUI" type="CanvasLayer" unique_id=600604910]
+script = ExtResource("1_vg0qh")
+
+[node name="Panel" type="Panel" parent="." unique_id=45641640]
+offset_right = 160.0
+offset_bottom = 250.0
+pivot_offset = Vector2(20, 0)
+pivot_offset_ratio = Vector2(20, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_vg0qh")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1488934953]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=1082921709]
+layout_mode = 2
+
+[node name="QuestLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=1094275817]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_mv1j6")
+theme_override_font_sizes/font_size = 14
+text = "Find The Go Bag Items
+
+WaterBottle
+Medicine
+Bag
+Flashlight
+Bandage
+Battery
+Firstaidkit"

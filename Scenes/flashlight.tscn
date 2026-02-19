@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cal762lpw57fu"]
+
+[ext_resource type="Texture2D" uid="uid://qjb5ayw5fgvw" path="res://Assets/Items/l0_sprite_04.png" id="1_5higp"]
+[ext_resource type="Script" uid="uid://10elmcxqmtk6" path="res://Scripts/flashlight.gd" id="1_ocaxa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x32u1"]
+size = Vector2(12, 11.5)
+
+[node name="item_name" type="Area2D" unique_id=1414902989]
+script = ExtResource("1_ocaxa")
+item_name = "Flashlight"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=549998521]
+position = Vector2(-12, -11.5)
+scale = Vector2(0.25, 0.28125)
+texture = ExtResource("1_5higp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1843391993]
+position = Vector2(-12, -12)
+shape = SubResource("RectangleShape2D_x32u1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

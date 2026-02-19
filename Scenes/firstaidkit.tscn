@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cicugj3sstre0"]
+
+[ext_resource type="Texture2D" uid="uid://yywgsi2fhum5" path="res://Assets/Items/l0_sprite_08.png" id="1_h1h0q"]
+[ext_resource type="Script" uid="uid://c38k6y1fl2mrt" path="res://Scripts/firstaidkit.gd" id="1_pvtww"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pvtww"]
+size = Vector2(13, 12)
+
+[node name="firstaidkit" type="Area2D" unique_id=2142475638]
+script = ExtResource("1_pvtww")
+item_name = "FirstAidKit"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1251031990]
+position = Vector2(-9, -10)
+scale = Vector2(0.4375, 0.375)
+texture = ExtResource("1_h1h0q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1260529945]
+position = Vector2(-9, -10)
+shape = SubResource("RectangleShape2D_pvtww")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

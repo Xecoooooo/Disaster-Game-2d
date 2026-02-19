@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b7dtsn6g0kpxa"]
+
+[ext_resource type="Script" uid="uid://0ohng7vsyswf" path="res://Scripts/quest_manager.gd" id="1_qsotp"]
+
+[node name="QuestManager" type="Node2D" unique_id=1072404486]
+script = ExtResource("1_qsotp")

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://d0sohlb3gvckm"]
+
+[ext_resource type="Texture2D" uid="uid://d0epk6n0ubxwc" path="res://Assets/Items/l0_sprite_03.png" id="1_m72u3"]
+[ext_resource type="Script" uid="uid://clml03t480wd6" path="res://Scripts/medicine.gd" id="1_w0iue"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w0iue"]
+size = Vector2(9.5, 7.5)
+
+[node name="item_name" type="Area2D" unique_id=1750933917]
+collision_layer = 16
+script = ExtResource("1_w0iue")
+item_name = "Medicine"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1092905454]
+position = Vector2(-11.5, -12)
+scale = Vector2(0.28124997, 0.24999999)
+texture = ExtResource("1_m72u3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=129946598]
+position = Vector2(-11.75, -12.25)
+shape = SubResource("RectangleShape2D_w0iue")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
